@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMA Nusantara Bangsa — Website Resmi</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    
+  </style>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="#home" class="nav-brand">
+      <img src="https://placehold.co/42x42/f5a623/ffffff?text=SN" alt="Logo SMA Nusantara Bangsa">
+      <span class="nav-brand-text">SMA Nusantara Bangsa</span>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#about"         class="nav-link">Tentang</a></li>
+      <li><a href="#facilities"    class="nav-link">Fasilitas</a></li>
+      <li><a href="#teachers"      class="nav-link">Guru</a></li>
+      <li><a href="#news"          class="nav-link">Berita</a></li>
+      <li><a href="#gallery"       class="nav-link">Galeri</a></li>
+      <li><a href="#contact"       class="nav-link">Kontak</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-slider">
+    <div class="hero-slide active"></div>
+    <div class="hero-slide"></div>
+    <div class="hero-slide"></div>
+  </div>
+
+  <div class="hero-floats">
+    <div class="flt"></div>
+    <div class="flt"></div>
+    <div class="flt"></div>
+    <div class="flt"></div>
+    <div class="dot-grid" id="dotGrid"></div>
+  </div>
+
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fas fa-star"></i>&nbsp; Terakreditasi A (Unggul)</div>
+      <h1>SMA Nusantara Bangsa</h1>
+      <p class="hero-tagline">Membentuk Generasi Cerdas, Berkarakter, dan Berdaya Saing — sejak 1985</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-primary"><i class="fas fa-phone"></i> Hubungi Kami</a>
+        <a href="#about"   class="btn btn-outline"><i class="fas fa-book-open"></i> Lihat Profil</a>
+      </div>
+    </div>
+    <div class="hero-img-wrap">
+      <img src="https://placehold.co/460x360/2e6db4/ffffff?text=Gedung+Sekolah" alt="SMA Nusantara Bangsa">
+    </div>
+  </div>
+
+  <div class="slider-controls">
+    <button class="sl-btn" id="slPrev"><i class="fas fa-chevron-left"></i></button>
+    <div class="sl-dots" id="slDots"></div>
+    <button class="sl-btn" id="slNext"><i class="fas fa-chevron-right"></i></button>
+  </div>
+</section>
+
+<!-- wave -->
+<div class="wave-sep">
+  <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#f0f4fa" opacity="0.55"/>
+    <path d="M0,55 C440,5 1000,72 1440,28 L1440,80 L0,80 Z" fill="#f0f4fa"/>
+  </svg>
+</div>
+
+<!-- ===== ABOUT ===== -->
+<section class="about-section section-pad" id="about">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-text reveal">
+        <p class="eyebrow">Tentang Kami</p>
+        <h2 class="section-title">Profil SMA Nusantara Bangsa</h2>
+        <div class="accent-line" style="margin:12px 0 0;"></div>
+        <p>SMA Nusantara Bangsa didirikan pada tahun <strong>1985</strong> sebagai lembaga pendidikan menengah atas yang berkomitmen menghasilkan generasi penerus bangsa yang unggul dalam ilmu pengetahuan, teknologi, dan karakter mulia. Selama hampir empat dekade, kami telah meluluskan ribuan alumni yang berkontribusi di berbagai bidang kehidupan.</p>
+        <p>Berlokasi di Depok, Jawa Barat, kami menyelenggarakan pendidikan berkualitas dengan fasilitas modern, tenaga pengajar berpengalaman, dan kurikulum yang terus diperbarui sesuai perkembangan zaman.</p>
+
+        <div class="vm-cards">
+          <div class="vm-card reveal" style="--delay:100ms">
+            <div class="vm-icon"><i class="fas fa-eye"></i></div>
+            <h4>Visi</h4>
+            <ul>
+              <li>Menjadi sekolah terdepan</li>
+              <li>Unggul dalam IPTEK & IMTAQ</li>
+              <li>Berdaya saing global</li>
+              <li>Berkarakter Pancasila</li>
+            </ul>
+          </div>
+          <div class="vm-card reveal" style="--delay:200ms">
+            <div class="vm-icon"><i class="fas fa-bullseye"></i></div>
+            <h4>Misi</h4>
+            <ul>
+              <li>Mengoptimalkan potensi siswa</li>
+              <li>Meningkatkan mutu pendidikan</li>
+              <li>Mengembangkan inovasi</li>
+              <li>Membangun karakter bangsa</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal" style="--delay:200ms">
+        <div class="principal-card">
+          <img src="https://placehold.co/96x96/f0f4fa/1a3c6e?text=KS" alt="Kepala Sekolah">
+          <h3>Drs. Ahmad Fauzi, M.Pd.</h3>
+          <p class="principal-pos">Kepala Sekolah</p>
+          <blockquote class="principal-quote">
+            "Pendidikan bukan sekadar transfer ilmu, melainkan investasi karakter untuk masa depan bangsa yang lebih gemilang. Kami berkomitmen memberikan yang terbaik untuk setiap siswa."
+          </blockquote>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== STATS ===== -->
+<section class="stats-section section-pad" id="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-card reveal" style="--delay:0ms">
+        <div class="stat-icon"><i class="fas fa-user-graduate"></i></div>
+        <div class="stat-number" data-target="1240">0</div>
+        <div class="stat-label">Siswa Aktif</div>
+      </div>
+      <div class="stat-card reveal" style="--delay:100ms">
+        <div class="stat-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+        <div class="stat-number" data-target="68">0</div>
+        <div class="stat-label">Tenaga Pengajar</div>
+      </div>
+      <div class="stat-card reveal" style="--delay:200ms">
+        <div class="stat-icon"><i class="fas fa-medal"></i></div>
+        <div class="stat-number" data-target="24">0</div>
+        <div class="stat-label">Ekstrakurikuler</div>
+      </div>
+      <div class="stat-card reveal" style="--delay:300ms">
+        <div class="stat-icon"><i class="fas fa-calendar-alt"></i></div>
+        <div class="stat-number" data-target="1985">0</div>
+        <div class="stat-label">Tahun Berdiri</div>
+      </div>
+    </div>
+    <div class="accred-badge reveal" style="--delay:400ms">
+      <i class="fas fa-certificate"></i>
+      <span>Akreditasi A (Unggul) — Badan Akreditasi Nasional S/M</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FACILITIES ===== -->
+<section class="facilities-section section-pad" id="facilities">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="eyebrow">Keunggulan</p>
+      <h2 class="section-title">Program & Fasilitas Unggulan</h2>
+      <div class="accent-line"></div>
+      <p class="section-subtitle" style="margin-top:12px;">Didukung sarana prasarana modern untuk menunjang proses belajar mengajar</p>
+    </div>
+    <div class="prog-grid">
+      <div class="prog-card reveal" style="--delay:0ms">
+        <div class="prog-icon"><i class="fas fa-flask"></i></div>
+        <h3>Program MIPA</h3>
+        <p>Pembelajaran sains berbasis riset dan eksperimen di laboratorium berstandar tinggi</p>
+      </div>
+      <div class="prog-card reveal" style="--delay:100ms">
+        <div class="prog-icon"><i class="fas fa-laptop-code"></i></div>
+        <h3>Teknologi & Informatika</h3>
+        <p>Literasi digital, coding, dan pemrograman untuk menyiapkan talenta masa depan</p>
+      </div>
+      <div class="prog-card reveal" style="--delay:200ms">
+        <div class="prog-icon"><i class="fas fa-globe-asia"></i></div>
+        <h3>Bahasa & Budaya</h3>
+        <p>Penguasaan bahasa asing dan pemahaman lintas budaya untuk siap bersaing global</p>
+      </div>
+      <div class="prog-card reveal" style="--delay:300ms">
+        <div class="prog-icon"><i class="fas fa-heart"></i></div>
+        <h3>Karakter & Spiritual</h3>
+        <p>Pembinaan akhlak mulia, kepemimpinan, dan nilai-nilai kebangsaan yang kuat</p>
+      </div>
+    </div>
+    <div class="fac-grid reveal" style="--delay:200ms">
+      <div class="fac-item">
+        <img src="https://placehold.co/600x400/2e6db4/ffffff?text=Laboratorium+IPA" alt="Lab IPA">
+        <div class="fac-overlay"><span>Laboratorium IPA</span></div>
+      </div>
+      <div class="fac-item">
+        <img src="https://placehold.co/600x400/1a3c6e/f0f4fa?text=Perpustakaan+Digital" alt="Perpustakaan">
+        <div class="fac-overlay"><span>Perpustakaan Digital</span></div>
+      </div>
+      <div class="fac-item">
+        <img src="https://placehold.co/600x400/f5a623/ffffff?text=Lapangan+Olahraga" alt="Lapangan">
+        <div class="fac-overlay"><span>Lapangan Olahraga</span></div>
+      </div>
+      <div class="fac-item">
+        <img src="https://placehold.co/600x400/152f58/f5a623?text=Aula+Serbaguna" alt="Aula">
+        <div class="fac-overlay"><span>Aula Serbaguna</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ORGANIZATION ===== -->
+<section class="org-section section-pad" id="organization">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="eyebrow">Manajemen</p>
+      <h2 class="section-title">Struktur Organisasi</h2>
+      <div class="accent-line"></div>
+    </div>
+    <div class="org-tree">
+      <div class="org-col reveal">
+        <div class="org-node head">
+          <h4>Drs. Ahmad Fauzi, M.Pd.</h4>
+          <p>Kepala Sekolah</p>
+        </div>
+        <div class="org-vline"></div>
+      </div>
+      <div class="org-row reveal" style="--delay:100ms">
+        <div class="org-col">
+          <div class="org-node"><h4>Hj. Sri Wahyuni, S.Pd.</h4><p>Waka Kurikulum</p></div>
+        </div>
+        <div class="org-col">
+          <div class="org-node"><h4>M. Ridwan, M.M.</h4><p>Waka Kesiswaan</p></div>
+        </div>
+        <div class="org-col">
+          <div class="org-node"><h4>Dra. Nurhayati</h4><p>Waka Humas</p></div>
+        </div>
+        <div class="org-col">
+          <div class="org-node"><h4>Bambang Santoso, S.T.</h4><p>Waka Sarana</p></div>
+        </div>
+      </div>
+      <div class="org-vline reveal" style="--delay:150ms"></div>
+      <div class="org-row reveal" style="--delay:200ms">
+        <div class="org-col">
+          <div class="org-node"><h4>Fitri Handayani, S.Si</h4><p>Koord. MIPA</p></div>
+        </div>
+        <div class="org-col">
+          <div class="org-node"><h4>Agus Setiawan, S.Pd</h4><p>Koord. IPS</p></div>
+        </div>
+        <div class="org-col">
+          <div class="org-node"><h4>Dewi Rahayu, M.Pd</h4><p>Koord. Bahasa</p></div>
+        </div>
+        <div class="org-col">
+          <div class="org-node"><h4>Siti Aminah, S.E.</h4><p>Bendahara</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TEACHERS ===== -->
+<section class="teachers-section section-pad" id="teachers">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="eyebrow">Tim Pengajar</p>
+      <h2 class="section-title">Profil Guru Kami</h2>
+      <div class="accent-line"></div>
+      <p class="section-subtitle" style="margin-top:12px;">Tenaga pendidik berpengalaman dan berdedikasi tinggi</p>
+    </div>
+    <div class="teachers-grid">
+
+      <div class="flip-card reveal" style="--delay:0ms">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <img src="https://placehold.co/280x210/f0f4fa/1a3c6e?text=Guru" alt="">
+            <div class="flip-front-info"><h3>Fitri Handayani, S.Si</h3></div>
+          </div>
+          <div class="flip-back">
+            <div class="f-icon"><i class="fas fa-atom"></i></div>
+            <h3>Fitri Handayani, S.Si</h3>
+            <span class="f-subj">Fisika & Kimia</span>
+            <p class="f-quote">"Ilmu pengetahuan adalah cahaya yang menerangi jalan menuju masa depan."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card reveal" style="--delay:80ms">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <img src="https://placehold.co/280x210/e8f0fb/1a3c6e?text=Guru" alt="">
+            <div class="flip-front-info"><h3>Agus Setiawan, S.Pd</h3></div>
+          </div>
+          <div class="flip-back">
+            <div class="f-icon"><i class="fas fa-globe"></i></div>
+            <h3>Agus Setiawan, S.Pd</h3>
+            <span class="f-subj">Ekonomi & Geografi</span>
+            <p class="f-quote">"Memahami dunia dimulai dari memahami lingkungan sekitar."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card reveal" style="--delay:160ms">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <img src="https://placehold.co/280x210/f0f4fa/2e6db4?text=Guru" alt="">
+            <div class="flip-front-info"><h3>Dewi Rahayu, M.Pd</h3></div>
+          </div>
+          <div class="flip-back">
+            <div class="f-icon"><i class="fas fa-language"></i></div>
+            <h3>Dewi Rahayu, M.Pd</h3>
+            <span class="f-subj">Bahasa Inggris</span>
+            <p class="f-quote">"Bahasa adalah jendela untuk melihat dunia yang lebih luas."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card reveal" style="--delay:240ms">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <img src="https://placehold.co/280x210/dce8f7/1a3c6e?text=Guru" alt="">
+            <div class="flip-front-info"><h3>Budi Santoso, S.Mat</h3></div>
+          </div>
+          <div class="flip-back">
+            <div class="f-icon"><i class="fas fa-square-root-alt"></i></div>
+            <h3>Budi Santoso, S.Mat</h3>
+            <span class="f-subj">Matematika</span>
+            <p class="f-quote">"Matematika bukan tentang angka, tapi tentang cara berpikir logis."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card reveal" style="--delay:80ms">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <img src="https://placehold.co/280x210/f0f4fa/1a3c6e?text=Guru" alt="">
+            <div class="flip-front-info"><h3>Rini Wulandari, S.Pd</h3></div>
+          </div>
+          <div class="flip-back">
+            <div class="f-icon"><i class="fas fa-book"></i></div>
+            <h3>Rini Wulandari, S.Pd</h3>
+            <span class="f-subj">Bahasa Indonesia</span>
+            <p class="f-quote">"Bahasa Indonesia adalah identitas kita sebagai bangsa yang bersatu."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card reveal" style="--delay:160ms">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <img src="https://placehold.co/280x210/e8f0fb/2e6db4?text=Guru" alt="">
+            <div class="flip-front-info"><h3>Doni Prasetyo, S.Kom</h3></div>
+          </div>
+          <div class="flip-back">
+            <div class="f-icon"><i class="fas fa-laptop-code"></i></div>
+            <h3>Doni Prasetyo, S.Kom</h3>
+            <span class="f-subj">TIK & Informatika</span>
+            <p class="f-quote">"Teknologi adalah alat; kreativitas adalah kekuatan sesungguhnya."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card reveal" style="--delay:240ms">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <img src="https://placehold.co/280x210/f0f4fa/1a3c6e?text=Guru" alt="">
+            <div class="flip-front-info"><h3>Anita Sari, S.Pd</h3></div>
+          </div>
+          <div class="flip-back">
+            <div class="f-icon"><i class="fas fa-dna"></i></div>
+            <h3>Anita Sari, S.Pd</h3>
+            <span class="f-subj">Biologi</span>
+            <p class="f-quote">"Kehidupan adalah karya ilmu yang paling indah untuk dipelajari."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card reveal" style="--delay:320ms">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <img src="https://placehold.co/280x210/dce8f7/1a3c6e?text=Guru" alt="">
+            <div class="flip-front-info"><h3>Hendra Gunawan, S.Pd</h3></div>
+          </div>
+          <div class="flip-back">
+            <div class="f-icon"><i class="fas fa-running"></i></div>
+            <h3>Hendra Gunawan, S.Pd</h3>
+            <span class="f-subj">Pend. Jasmani & Olahraga</span>
+            <p class="f-quote">"Tubuh yang sehat adalah fondasi untuk pikiran yang jernih."</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== STUDENT AFFAIRS ===== -->
+<section class="kesiswaan-section section-pad" id="student_affairs">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="eyebrow">Kesiswaan</p>
+      <h2 class="section-title">Kegiatan & Pengembangan Siswa</h2>
+      <div class="accent-line"></div>
+    </div>
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="ekskul">Ekstrakurikuler</button>
+      <button class="tab-btn" data-tab="prestasi">Prestasi</button>
+      <button class="tab-btn" data-tab="kegiatan">Kegiatan</button>
+    </div>
+
+    <div class="tab-pane active" id="tab-ekskul">
+      <div class="ks-card">
+        <img src="https://placehold.co/400x155/2e6db4/ffffff?text=Paskibra" alt="Paskibra">
+        <div class="ks-card-body"><h3>Paskibra</h3><p>Melatih kedisiplinan, kepemimpinan, dan jiwa patriotisme siswa</p></div>
+      </div>
+      <div class="ks-card">
+        <img src="https://placehold.co/400x155/1a3c6e/ffffff?text=PMR" alt="PMR">
+        <div class="ks-card-body"><h3>PMR (Palang Merah Remaja)</h3><p>Mengembangkan kepedulian sosial dan keahlian pertolongan pertama</p></div>
+      </div>
+      <div class="ks-card">
+        <img src="https://placehold.co/400x155/f5a623/ffffff?text=Basket" alt="Basket">
+        <div class="ks-card-body"><h3>Bola Basket</h3><p>Tim basket yang telah meraih berbagai kejuaraan tingkat kota dan provinsi</p></div>
+      </div>
+    </div>
+
+    <div class="tab-pane" id="tab-prestasi">
+      <div class="ks-card">
+        <img src="https://placehold.co/400x155/2e6db4/f5a623?text=Olimpiade+Sains" alt="OSN">
+        <div class="ks-card-body"><h3>Olimpiade Sains Nasional</h3><p>Juara 2 bidang Fisika tingkat Provinsi Jawa Barat 2024</p></div>
+      </div>
+      <div class="ks-card">
+        <img src="https://placehold.co/400x155/1a3c6e/f5a623?text=Lomba+Debat" alt="Debat">
+        <div class="ks-card-body"><h3>Lomba Debat Bahasa Inggris</h3><p>Juara 1 tingkat Kota Depok 2024</p></div>
+      </div>
+      <div class="ks-card">
+        <img src="https://placehold.co/400x155/f5a623/1a3c6e?text=Karya+Ilmiah" alt="KIR">
+        <div class="ks-card-body"><h3>Karya Ilmiah Remaja</h3><p>Finalis nasional Kompetisi KIR Pelajar 2023</p></div>
+      </div>
+    </div>
+
+    <div class="tab-pane" id="tab-kegiatan">
+      <div class="ks-card">
+        <img src="https://placehold.co/400x155/2e6db4/ffffff?text=MPLS" alt="MPLS">
+        <div class="ks-card-body"><h3>MPLS (Orientasi Siswa Baru)</h3><p>Pengenalan lingkungan sekolah bagi siswa baru secara ramah dan edukatif</p></div>
+      </div>
+      <div class="ks-card">
+        <img src="https://placehold.co/400x155/1a3c6e/ffffff?text=Pentas+Seni" alt="Pensi">
+        <div class="ks-card-body"><h3>Pentas Seni Tahunan</h3><p>Ajang apresiasi seni dan bakat siswa yang diselenggarakan tiap tahun</p></div>
+      </div>
+      <div class="ks-card">
+        <img src="https://placehold.co/400x155/f5a623/ffffff?text=Kemah+Pelajar" alt="Kemah">
+        <div class="ks-card-body"><h3>Kemah Pelajar</h3><p>Meningkatkan kerjasama dan kecintaan terhadap alam dan lingkungan hidup</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ACHIEVEMENTS ===== -->
+<section class="achieve-section section-pad" id="achievements">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="eyebrow">Torehan</p>
+      <h2 class="section-title">Prestasi Sekolah</h2>
+      <div class="accent-line"></div>
+      <p class="section-subtitle" style="margin-top:12px;">Bukti nyata dedikasi dan kerja keras seluruh warga sekolah</p>
+    </div>
+    <div class="achieve-timeline">
+      <div class="achieve-item reveal">
+        <div class="achieve-card">
+          <span class="trophy gold"><i class="fas fa-trophy"></i></span>
+          <div class="achieve-info">
+            <h4>Juara 1 Olimpiade Matematika</h4>
+            <div class="achieve-meta"><span class="tag-year">2024</span><span class="tag-level">Tingkat Nasional</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="achieve-item reveal" style="--delay:80ms">
+        <div class="achieve-card">
+          <span class="trophy gold"><i class="fas fa-trophy"></i></span>
+          <div class="achieve-info">
+            <h4>Juara 1 Lomba Debat Bahasa Inggris</h4>
+            <div class="achieve-meta"><span class="tag-year">2024</span><span class="tag-level">Tingkat Kota</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="achieve-item reveal" style="--delay:160ms">
+        <div class="achieve-card">
+          <span class="trophy silver"><i class="fas fa-trophy"></i></span>
+          <div class="achieve-info">
+            <h4>Juara 2 OSN Bidang Fisika</h4>
+            <div class="achieve-meta"><span class="tag-year">2024</span><span class="tag-level">Tingkat Provinsi</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="achieve-item reveal" style="--delay:240ms">
+        <div class="achieve-card">
+          <span class="trophy gold"><i class="fas fa-trophy"></i></span>
+          <div class="achieve-info">
+            <h4>Juara 1 Turnamen Basket Pelajar</h4>
+            <div class="achieve-meta"><span class="tag-year">2023</span><span class="tag-level">Tingkat Provinsi</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="achieve-item reveal" style="--delay:320ms">
+        <div class="achieve-card">
+          <span class="trophy bronze"><i class="fas fa-trophy"></i></span>
+          <div class="achieve-info">
+            <h4>Juara 3 Lomba Karya Ilmiah Remaja</h4>
+            <div class="achieve-meta"><span class="tag-year">2023</span><span class="tag-level">Tingkat Nasional</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="achieve-item reveal" style="--delay:400ms">
+        <div class="achieve-card">
+          <span class="trophy gold"><i class="fas fa-trophy"></i></span>
+          <div class="achieve-info">
+            <h4>Sekolah Adiwiyata Mandiri</h4>
+            <div class="achieve-meta"><span class="tag-year">2022</span><span class="tag-level">Tingkat Nasional</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NEWS ===== -->
+<section class="news-section section-pad" id="news">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="eyebrow">Informasi</p>
+      <h2 class="section-title">Pengumuman & Berita</h2>
+      <div class="accent-line"></div>
+    </div>
+    <div class="news-layout">
+      <div class="news-stack">
+        <div class="news-card reveal">
+          <img src="https://placehold.co/128x100/2e6db4/ffffff?text=Berita" alt="">
+          <div class="news-body">
+            <p class="news-date"><i class="fas fa-calendar-alt"></i> 28 Maret 2026</p>
+            <h3>Siswa SMA Nusantara Bangsa Raih Emas di Olimpiade Matematika Nasional</h3>
+            <p>Tim olimpiade kami berhasil membawa pulang medali emas setelah bersaing ketat dengan lebih dari 500 peserta dari seluruh Indonesia.</p>
+          </div>
+        </div>
+        <div class="news-card reveal" style="--delay:100ms">
+          <img src="https://placehold.co/128x100/1a3c6e/ffffff?text=Berita" alt="">
+          <div class="news-body">
+            <p class="news-date"><i class="fas fa-calendar-alt"></i> 20 Maret 2026</p>
+            <h3>Penerimaan Peserta Didik Baru (PPDB) Tahun Ajaran 2026/2027 Resmi Dibuka</h3>
+            <p>Pendaftaran PPDB online dibuka mulai 1 April 2026. Kuota terbatas untuk jalur prestasi dan reguler.</p>
+          </div>
+        </div>
+        <div class="news-card reveal" style="--delay:200ms">
+          <img src="https://placehold.co/128x100/f5a623/ffffff?text=Berita" alt="">
+          <div class="news-body">
+            <p class="news-date"><i class="fas fa-calendar-alt"></i> 15 Maret 2026</p>
+            <h3>Workshop Literasi Digital: Memanfaatkan AI dalam Pembelajaran</h3>
+            <p>Pelatihan intensif pemanfaatan kecerdasan buatan untuk mendukung proses belajar mengajar yang lebih efektif.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="news-aside reveal" style="--delay:200ms">
+        <h3><i class="fas fa-bullhorn" style="color:var(--color-accent);margin-right:6px;"></i> Pengumuman Penting</h3>
+        <div class="ann-list">
+          <div class="ann-item"><span class="badge-new">NEW</span><p>PPDB 2026/2027 dibuka mulai 1 April 2026</p></div>
+          <div class="ann-item"><span class="badge-new">NEW</span><p>Ujian Akhir Semester dijadwalkan 10–18 Juni 2026</p></div>
+          <div class="ann-item"><p>Pembayaran SPP Bulan April batas 10 April 2026</p></div>
+          <div class="ann-item"><p>Libur Lebaran 28 Maret – 7 April 2026</p></div>
+          <div class="ann-item"><p>Rapat wali murid kelas XII: 15 April 2026</p></div>
+        </div>
+
+        <h3 style="margin-top:28px;"><i class="fas fa-calendar" style="color:var(--color-accent);margin-right:6px;"></i> Kalender Akademik</h3>
+        <table class="cal-table">
+          <thead><tr><th>Kegiatan</th><th>Tanggal</th></tr></thead>
+          <tbody>
+            <tr><td>PPDB Gelombang 1</td><td>1–15 Apr</td></tr>
+            <tr><td>Libur Lebaran</td><td>28 Mar–7 Apr</td></tr>
+            <tr><td>UTS Semester II</td><td>12–17 Mei</td></tr>
+            <tr><td>Ujian Akhir Semester</td><td>10–18 Jun</td></tr>
+            <tr><td>Pembagian Rapor</td><td>25 Jun</td></tr>
+            <tr><td>Libur Kenaikan Kelas</td><td>26 Jun–14 Jul</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="gallery-section section-pad" id="gallery">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="eyebrow">Dokumentasi</p>
+      <h2 class="section-title">Galeri Kegiatan</h2>
+      <div class="accent-line"></div>
+      <p class="section-subtitle" style="margin-top:12px;">Momen berharga dari berbagai kegiatan sekolah</p>
+    </div>
+    <div class="gal-grid">
+      <div class="gal-item reveal"              data-src="https://placehold.co/800x600/1a3c6e/ffffff?text=Upacara+Bendera"  data-caption="Upacara Bendera">
+        <img src="https://placehold.co/600x450/1a3c6e/ffffff?text=Upacara+Bendera" alt="Upacara">
+        <div class="gal-overlay"><span>Upacara Bendera</span></div>
+      </div>
+      <div class="gal-item reveal" style="--delay:50ms"  data-src="https://placehold.co/800x600/2e6db4/ffffff?text=Lomba+Kelas"     data-caption="Lomba Antar Kelas">
+        <img src="https://placehold.co/600x450/2e6db4/ffffff?text=Lomba+Kelas" alt="Lomba">
+        <div class="gal-overlay"><span>Lomba Antar Kelas</span></div>
+      </div>
+      <div class="gal-item reveal" style="--delay:100ms" data-src="https://placehold.co/800x600/f5a623/ffffff?text=Praktikum+Lab"    data-caption="Praktikum Laboratorium">
+        <img src="https://placehold.co/600x450/f5a623/ffffff?text=Praktikum+Lab" alt="Lab">
+        <div class="gal-overlay"><span>Praktikum Laboratorium</span></div>
+      </div>
+      <div class="gal-item reveal" style="--delay:150ms" data-src="https://placehold.co/800x600/1a3c6e/f5a623?text=Pentas+Seni"     data-caption="Pentas Seni Tahunan">
+        <img src="https://placehold.co/600x450/1a3c6e/f5a623?text=Pentas+Seni" alt="Pensi">
+        <div class="gal-overlay"><span>Pentas Seni Tahunan</span></div>
+      </div>
+      <div class="gal-item reveal" style="--delay:200ms" data-src="https://placehold.co/800x600/2e6db4/f5a623?text=Olahraga"        data-caption="Kegiatan Olahraga">
+        <img src="https://placehold.co/600x450/2e6db4/f5a623?text=Olahraga" alt="Olahraga">
+        <div class="gal-overlay"><span>Kegiatan Olahraga</span></div>
+      </div>
+      <div class="gal-item reveal" style="--delay:250ms" data-src="https://placehold.co/800x600/f0f4fa/1a3c6e?text=Wisuda"          data-caption="Wisuda Kelas XII">
+        <img src="https://placehold.co/600x450/f0f4fa/1a3c6e?text=Wisuda" alt="Wisuda">
+        <div class="gal-overlay"><span>Wisuda Kelas XII</span></div>
+      </div>
+      <div class="gal-item reveal" style="--delay:300ms" data-src="https://placehold.co/800x600/1a3c6e/ffffff?text=Studi+Lapangan"  data-caption="Studi Lapangan">
+        <img src="https://placehold.co/600x450/1a3c6e/ffffff?text=Studi+Lapangan" alt="Field trip">
+        <div class="gal-overlay"><span>Studi Lapangan</span></div>
+      </div>
+      <div class="gal-item reveal" style="--delay:350ms" data-src="https://placehold.co/800x600/2e6db4/ffffff?text=Pramuka"         data-caption="Kegiatan Pramuka">
+        <img src="https://placehold.co/600x450/2e6db4/ffffff?text=Pramuka" alt="Pramuka">
+        <div class="gal-overlay"><span>Kegiatan Pramuka</span></div>
+      </div>
+      <div class="gal-item reveal" style="--delay:400ms" data-src="https://placehold.co/800x600/f5a623/1a3c6e?text=English+Club"    data-caption="English Club">
+        <img src="https://placehold.co/600x450/f5a623/1a3c6e?text=English+Club" alt="English Club">
+        <div class="gal-overlay"><span>English Club</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testi-section section-pad" id="testimonials">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="eyebrow" style="color:var(--color-accent);">Suara Mereka</p>
+      <h2 class="section-title" style="color:#fff;">Testimoni & Alumni</h2>
+      <div class="accent-line"></div>
+    </div>
+    <div class="testi-wrap" id="testiWrap">
+      <div class="testi-track" id="testiTrack">
+
+        <div class="testi-slide">
+          <div class="testi-card">
+            <div class="qi"><i class="fas fa-quote-left"></i></div>
+            <p>"Anak saya sangat berkembang sejak bersekolah di SMA Nusantara Bangsa. Guru-gurunya penuh dedikasi, lingkungan kondusif, dan programnya mendukung pertumbuhan karakter anak secara menyeluruh."</p>
+            <div class="testi-author">
+              <img src="https://placehold.co/50x50/f0f4fa/1a3c6e?text=IR" alt="Ibu Ratna">
+              <div class="testi-author-info">
+                <h4>Ibu Ratna Dewi</h4>
+                <span>Orang Tua Siswa Kelas XI</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-slide">
+          <div class="testi-card">
+            <div class="qi"><i class="fas fa-quote-left"></i></div>
+            <p>"Saya alumni angkatan 2019 dan sangat bersyukur pernah bersekolah di sini. Nilai-nilai yang diajarkan — kedisiplinan, kejujuran, dan kerja keras — masih selalu saya pegang hingga sekarang."</p>
+            <div class="testi-author">
+              <img src="https://placehold.co/50x50/2e6db4/ffffff?text=RH" alt="Rizky">
+              <div class="testi-author-info">
+                <h4>Rizky Hardiansyah</h4>
+                <span>Alumni 2019 — Mahasiswa Universitas Indonesia</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-slide">
+          <div class="testi-card">
+            <div class="qi"><i class="fas fa-quote-left"></i></div>
+            <p>"Program ekstrakurikuler di sini sangat beragam. Saya menemukan passion di bidang teknologi melalui Kelompok Informatika yang akhirnya membawa saya ke Olimpiade IT tingkat nasional."</p>
+            <div class="testi-author">
+              <img src="https://placehold.co/50x50/1a3c6e/f5a623?text=SA" alt="Siti">
+              <div class="testi-author-info">
+                <h4>Siti Aisyah</h4>
+                <span>Alumni 2021 — Mahasiswi ITS Surabaya</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="testi-dots" id="testiDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LOCATION ===== -->
+<section class="location-section section-pad" id="location">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="eyebrow">Lokasi</p>
+      <h2 class="section-title">Temukan Kami</h2>
+      <div class="accent-line"></div>
+    </div>
+    <div class="loc-grid">
+      <div class="map-wrap reveal">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322323!2d106.82496731475485!3d-6.194801195510265!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f5390917d759%3A0x6b45e67356080477!2sGambir%2C%20Jakarta%20Pusat!5e0!3m2!1sid!2sid!4v1"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+      <div class="loc-card reveal" style="--delay:200ms">
+        <h3><i class="fas fa-map-marker-alt" style="color:var(--color-accent);margin-right:8px;"></i> Informasi Lokasi</h3>
+        <div class="loc-row">
+          <i class="fas fa-map-pin"></i>
+          <p>Jl. Pendidikan No. 17, Depok, Jawa Barat 16412</p>
+        </div>
+        <div class="loc-row">
+          <i class="fas fa-phone"></i>
+          <p>(021) 1234-5678</p>
+        </div>
+        <div class="loc-row">
+          <i class="fas fa-envelope"></i>
+          <p>info@smanusantarabangsa.sch.id</p>
+        </div>
+        <p style="font-size:0.85rem;color:rgba(255,255,255,0.85);margin-bottom:10px;font-family:var(--font-heading);">Jam Operasional</p>
+        <table class="hrs-table">
+          <tr><td>Senin – Jumat</td><td>07.00 – 15.30 WIB</td></tr>
+          <tr><td>Sabtu</td><td>07.00 – 12.00 WIB</td></tr>
+          <tr><td>Minggu</td><td>Tutup</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact-section section-pad" id="contact">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="eyebrow">Hubungi Kami</p>
+      <h2 class="section-title">Kontak & Social Media</h2>
+      <div class="accent-line"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h3>Kami siap membantu Anda</h3>
+        <a href="https://wa.me/6281234567890?text=Halo%2C%20saya%20ingin%20mengetahui%20lebih%20lanjut%20tentang%20SMA%20Nusantara%20Bangsa" class="wa-btn" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp" style="font-size:1.3rem;"></i> Chat via WhatsApp
+        </a>
+        <div class="cinfo-row">
+          <div class="cinfo-icon"><i class="fas fa-phone"></i></div>
+          <p>(021) 1234-5678</p>
+        </div>
+        <div class="cinfo-row">
+          <div class="cinfo-icon"><i class="fas fa-envelope"></i></div>
+          <p>info@smanusantarabangsa.sch.id</p>
+        </div>
+        <div class="cinfo-row">
+          <div class="cinfo-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <p>Jl. Pendidikan No. 17, Depok, Jawa Barat 16412</p>
+        </div>
+        <p style="font-size:0.9rem;font-weight:600;color:var(--color-primary);margin-top:24px;margin-bottom:12px;">Ikuti Kami</p>
+        <div class="social-row">
+          <a href="#" class="soc-ico soc-ig" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="soc-ico soc-fb" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="soc-ico soc-yt" title="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="soc-ico soc-tt" title="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <div class="contact-form reveal" style="--delay:200ms">
+        <h3>Kirim Pesan / Buku Tamu</h3>
+        <form action="mailto:info@smanusantarabangsa.sch.id" method="post" enctype="text/plain">
+          <div class="form-group">
+            <label for="fName">Nama Lengkap</label>
+            <input type="text" id="fName" name="Nama" placeholder="Masukkan nama Anda" required>
+          </div>
+          <div class="form-group">
+            <label for="fEmail">Alamat Email</label>
+            <input type="email" id="fEmail" name="Email" placeholder="email@contoh.com" required>
+          </div>
+          <div class="form-group">
+            <label for="fMsg">Pesan</label>
+            <textarea id="fMsg" name="Pesan" placeholder="Tulis pesan Anda di sini..." required></textarea>
+          </div>
+          <button type="submit" class="form-submit">Kirim Pesan &nbsp;<i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="https://placehold.co/52x52/f5a623/ffffff?text=SN" alt="Logo">
+        <h3>SMA Nusantara Bangsa</h3>
+        <p>Membentuk generasi cerdas, berkarakter, dan berdaya saing untuk kemajuan bangsa Indonesia.</p>
+        <div class="ft-social">
+          <a href="#" class="ft-soc"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="ft-soc"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="ft-soc"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="ft-soc"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="#about">Tentang Kami</a></li>
+          <li><a href="#facilities">Fasilitas</a></li>
+          <li><a href="#organization">Struktur Organisasi</a></li>
+          <li><a href="#teachers">Profil Guru</a></li>
+          <li><a href="#news">Berita</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Program</h4>
+        <ul>
+          <li><a href="#student_affairs">Ekstrakurikuler</a></li>
+          <li><a href="#achievements">Prestasi</a></li>
+          <li><a href="#gallery">Galeri</a></li>
+          <li><a href="#testimonials">Testimoni Alumni</a></li>
+          <li><a href="#contact">Hubungi Kami</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontak</h4>
+        <ul>
+          <li><a href="tel:02112345678"><i class="fas fa-phone" style="color:var(--color-accent);margin-right:6px;"></i>(021) 1234-5678</a></li>
+          <li><a href="mailto:info@smanusantarabangsa.sch.id"><i class="fas fa-envelope" style="color:var(--color-accent);margin-right:6px;"></i>info@smanusantara...</a></li>
+          <li><a href="#location"><i class="fas fa-map-pin" style="color:var(--color-accent);margin-right:6px;"></i>Depok, Jawa Barat</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 SMA Nusantara Bangsa. Hak cipta dilindungi undang-undang. | Dibuat oleh <a href="#">[NAMA BRAND] by ilycode softwarelabs</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <span class="lb-close" id="lbClose">&times;</span>
+  <img class="lb-img" id="lbImg" src="" alt="">
+  <p class="lb-caption" id="lbCaption"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
